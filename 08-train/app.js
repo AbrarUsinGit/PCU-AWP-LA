@@ -1,0 +1,1 @@
+var timer=null,pos=0,dir=1;function start(){if(!timer)timer=setInterval(function(){pos+=dir;if(pos>innerWidth-90)pos=0;if(pos<0)pos=innerWidth-90;document.getElementById('train').style.left=pos+'px';document.getElementById('s').textContent='Moving'},30)}function stop(){clearInterval(timer);timer=null;document.getElementById('s').textContent='Stopped'}

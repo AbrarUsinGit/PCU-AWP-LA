@@ -1,0 +1,1 @@
+function calc(){var n=Number(document.getElementById('n').value),v=1;if(!Number.isInteger(n)||n<0||n>18){document.getElementById('out').textContent='Enter an integer from 0 to 18';return}for(var i=2;i<=n;i++)v*=i;document.getElementById('out').textContent=n+'! = '+v}

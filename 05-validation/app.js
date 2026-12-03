@@ -1,0 +1,1 @@
+document.getElementById('f').onsubmit=function(e){e.preventDefault();document.getElementById('m').textContent=document.getElementById('n').value.trim()&&document.getElementById('p').value.length>=6?'Form is valid':'Enter a name and a password of at least 6 characters'}
