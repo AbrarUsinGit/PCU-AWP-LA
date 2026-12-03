@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="studentApp">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Subjects</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="app.js"></script>
+  <style>body { font: 16px Arial, sans-serif; margin: 30px; } table { border-collapse: collapse; } th, td { border: 1px solid #777; padding: 8px 12px; text-align: left; }</style>
+</head>
+<body ng-controller="StudentController">
+  <h1>Student Information and Subjects</h1>
+  <table>
+    <thead><tr><th>Name</th><th>Roll Number</th><th>Subjects</th></tr></thead>
+    <tbody>
+      <tr ng-repeat="student in students">
+        <td ng-bind="student.name"></td><td ng-bind="student.rollNumber"></td>
+        <td><span ng-repeat="subject in student.subjects">{{subject}}<span ng-if="!$last">, </span></span></td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

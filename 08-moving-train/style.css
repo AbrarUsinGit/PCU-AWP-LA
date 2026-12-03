@@ -1,0 +1,4 @@
+body { margin: 30px auto; padding: 0 16px; max-width: 700px; font: 16px Arial, sans-serif; }
+.track { position: relative; height: 100px; overflow: hidden; border-bottom: 4px solid #555; background: #f4f4f4; }
+#train { position: absolute; left: 0; bottom: 8px; font-size: 42px; }
+button { margin: 14px 8px 0 0; padding: 8px 14px; }

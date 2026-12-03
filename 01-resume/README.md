@@ -1,4 +1,3 @@
 # Resume
 
-## Run
-Open index.html in a browser and edit the sample details.
+Open `index.html` in a web browser. Edit the sample details in the HTML to make this resume your own.

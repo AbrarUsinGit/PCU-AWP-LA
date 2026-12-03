@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="expressionApp">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AngularJS Expressions</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="app.js"></script>
+</head>
+<body ng-controller="ExpressionController">
+  <h1>AngularJS Expressions</h1>
+  <h2>Object</h2>
+  <p>Name: {{student.name}} | Course: {{student.course}}</p>
+  <h2>Array</h2>
+  <p>Subjects: {{subjects[0]}}, {{subjects[1]}}, {{subjects[2]}}</p>
+  <h2>Calculation</h2>
+  <p>Total: {{firstNumber}} + {{secondNumber}} = {{firstNumber + secondNumber}}</p>
+</body>
+</html>

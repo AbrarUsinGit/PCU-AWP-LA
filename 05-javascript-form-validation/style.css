@@ -1,0 +1,6 @@
+body { margin: 30px auto; padding: 0 16px; max-width: 440px; font: 16px Arial, sans-serif; }
+label, input { display: block; width: 100%; box-sizing: border-box; }
+label { margin-top: 14px; }
+input { margin-top: 5px; padding: 8px; }
+button { margin-top: 18px; padding: 8px 14px; }
+#message { color: #235d32; }

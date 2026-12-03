@@ -1,0 +1,5 @@
+body { margin: 30px auto; padding: 0 16px; max-width: 420px; font: 16px Arial, sans-serif; }
+label, input { display: block; width: 100%; box-sizing: border-box; }
+label { margin-top: 14px; }
+input { padding: 8px; margin-top: 4px; }
+button { margin-top: 18px; padding: 8px 14px; }
